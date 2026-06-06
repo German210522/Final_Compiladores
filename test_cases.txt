@@ -1,0 +1,48 @@
+// Casos de prueba - Verificador de codigo
+// Compiladores - Examen Final - UMG 2026
+
+// --- Declaraciones correctas ---
+int edad = 25;
+float precio = 10.5;
+string nombre = "Juan";
+bool activo = true;
+
+// --- Operaciones ---
+int resultado = edad + 5;
+edad = edad + 1;
+edad++;
+
+// --- Condicional ---
+if (edad > 18) {
+    print("Es mayor de edad");
+}
+
+// --- Ciclo ---
+while (edad < 30) {
+    edad++;
+}
+
+// --- For ---
+for (int i = 0; i < 5; i++) {
+    resultado = resultado + i;
+}
+
+// === ERRORES ===
+
+// Error lexico: caracter ilegal
+int x@ = 5;
+
+// Error semantico: variable no declarada
+noExiste = 100;
+
+// Error semantico: tipo incompatible
+int numero = "texto";
+
+// Error semantico: redeclaracion
+int edad;
+
+// Error sintactico: falta punto y coma
+int y = 10
+
+// Advertencia: division por cero
+int div = 10 / 0;

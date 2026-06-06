@@ -1,0 +1,15 @@
+# Archivos generados por Flex y Bison
+lex.yy.c
+parser.tab.c
+parser.tab.h
+parser.output
+
+# Ejecutable compilado
+verificador.exe
+
+# ZIP descargado durante instalacion
+*.zip
+
+# Archivos temporales de Windows
+Thumbs.db
+desktop.ini
